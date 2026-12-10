@@ -311,12 +311,12 @@ function flake(heart){const i=document.createElement('i');if(heart){i.className=
 if(!reduce){for(let n=0;n<72;n++)flake(n%4===0)}
 
 const PHOTOS=[
- {src:'fotos/1.jpg',cap:'Málaga, por mi cumple',wide:true},
- {src:'fotos/2.jpg',cap:'Festival of Lights, Berlín'},
- {src:'fotos/3.jpg',cap:'Modo disfraz'},
- {src:'fotos/4.jpg',cap:'Día de fútbol'},
- {src:'fotos/5.jpg',cap:'Mi sitio favorito'},
- {src:'fotos/6.jpg',cap:'Contigo, en moto'}
+ {src:'1.jpg',cap:'Málaga, por mi cumple',wide:true},
+ {src:'2.jpg',cap:'Festival of Lights, Berlín'},
+ {src:'3.jpg',cap:'Modo disfraz'},
+ {src:'4.jpg',cap:'Día de fútbol'},
+ {src:'5.jpg',cap:'Mi sitio favorito'},
+ {src:'6.jpg',cap:'Contigo, en moto'}
 ];
 const car=$('car');
 car.innerHTML=PHOTOS.map((p,i)=>`<figure class="pola${p.wide?' wide':''}"><div class="tape"></div><div class="ph">${p.src?`<img src="${esc(p.src)}" alt="" loading="lazy">`:'Foto '+(i+1)}</div><figcaption>${esc(p.cap)}</figcaption></figure>`).join('');
